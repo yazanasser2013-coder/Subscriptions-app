@@ -1,29 +1,42 @@
 {
   "expo": {
-    "name": "Subscription",
-    "slug": "Subscription",
+    "name": "Subscription_app",
+    "slug": "subscription",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.y_92926.Subscription"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e7791556-a93d-4cf8-8859-cee872ad50df"
+      }
+    },
+    "owner": "zeno108",
+    "jsEngine": "jsc",
+    "plugins": [
+      "expo-sqlite",
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": null
+        }
+      ],
+      "expo-build-properties"
+    ]
   }
 }
